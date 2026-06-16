@@ -1,0 +1,49 @@
+.hero-section {
+  width: 100%;
+  margin-top: -8px;
+  background-image: url(../images/bg/Backgraund-hero.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+
+  &__container {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 65px;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 50px;
+      width: 60%;
+      height: 100%;
+      background-image: url(../../images/bg/background-elements.png);
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: right;
+    }
+  }
+
+  &__content {
+    margin-top: 212px;
+    margin-bottom: 236px;
+  }
+  &__title {
+    font-family: "Rowdies", sans-serif;
+    font-size: 72px;
+    margin-bottom: 40px;
+  }
+
+  &__text {
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+  }
+
+  &__image {
+    margin-bottom: 60px;
+  }
+}

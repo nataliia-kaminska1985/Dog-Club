@@ -1,0 +1,22 @@
+.c-order-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+
+  &__flield {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+
+  &__title {
+    margin-bottom: 16px;
+  }
+
+  &__text {
+    margin-bottom: 42px;
+    letter-spacing: 5%;
+  }
+}

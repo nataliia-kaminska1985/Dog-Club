@@ -1,0 +1,38 @@
+.header {
+  @media screen and (min-width: $bp-desktop) {
+    padding-top: 32px;
+  }
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 24px;
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    padding: 14px 0;
+  }
+
+  &__nav-action {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  &__burger {
+    width: 20px;
+    height: 14px;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    fill: var(--color-brand-normal);
+
+    @media screen and (min-width: $bp-desktop) {
+      display: none;
+    }
+  }
+}

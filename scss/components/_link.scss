@@ -1,0 +1,10 @@
+.link {
+  color: var(--color-brand-dark);
+  text-decoration: none;
+  transition: color 0.3s;
+  letter-spacing: 5%;
+}
+.link:hover {
+  font-weight: 700;
+  color: var(--color-brand-normal);
+}

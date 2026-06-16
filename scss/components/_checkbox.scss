@@ -1,0 +1,36 @@
+.checkbox {
+  &__policy {
+    order: 2;
+  }
+  &__label {
+    position: relative; // Додаємо базу для absolute
+    margin-left: 24px;
+    color: var(--color-secondari-grin);
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1;
+    cursor: pointer; // Зручно для користувача
+  }
+
+  &__input:checked + &__label::before {
+    background-image: url("../../images/contactForma/tick.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 8px 8px; // Задаємо розмір галочки всередині квадрата 16x16
+  }
+
+  &__label::before {
+    position: absolute;
+    // top: 50%; // Вирівнюємо по центру тексту
+    // left: -24px; // Ставимо у ваш відступ margin-left
+    // transform: translateY(-50%);
+    top: 0;
+    left: 0;
+    margin-left: -24px;
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--color-secondari-grin);
+    border-radius: 2px;
+    content: "";
+  }
+}

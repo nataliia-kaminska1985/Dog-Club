@@ -1,0 +1,83 @@
+.input {
+  &__control {
+    padding: 17px 40px 17px 80px;
+    width: 100%;
+    overflow: auto;
+    border: 1px solid var(--color-brand-normal);
+    border-radius: 8px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-position: 40px center;
+    background-size: 32px 32px;
+
+    &:focus {
+      outline: none;
+    }
+
+    &::placeholder {
+      color: var(--color-brand-normal);
+      font-size: 18px;
+      line-height: 1.3;
+      letter-spacing: 5%;
+    }
+
+    &:focus::placeholder {
+      color: var(--color-brand-dark);
+    }
+
+    &--footer {
+      display: block;
+      width: 320px;
+      max-width: 100%;
+      padding: 10.5px 24px;
+      margin-bottom: 16px;
+
+      &:focus {
+        outline: none;
+      }
+
+      &::placeholder {
+        font-weight: 700;
+        font-size: 16px;
+      }
+    }
+
+    &--footer-email {
+      padding-left: 56px;
+      background-image: url("../../images/contactForma/Your-email.svg");
+      background-position: 24px center;
+      background-size: 24px 24px;
+    }
+  }
+}
+
+.form-label {
+  display: block;
+}
+
+.input-name {
+  background-image: url(../../images/contactForma/Your-name.svg);
+}
+.input-pet {
+  background-image: url(../../images/contactForma/Pet_name.svg);
+}
+.input-phone {
+  background-image: url(../../images/contactForma/Your_phone.svg);
+}
+.input-email {
+  background-image: url(../../images/contactForma/Your-email.svg);
+}
+
+/* imput images*/
+// .input-wrapper {
+//   position: relative;
+// }
+// .input-icon {
+//   position: absolute; /* Виймаємо іконку з потоку документа */
+//   left: 40px; /* Відстань від лівого краю інпуту */
+//   top: 50%; /* Зсуваємо на 50% вниз від контейнера */
+//   transform: translateY(-50%); /* Ідеальне вертикальне центрування */
+//   width: 32px; /* Фіксований розмір іконки */
+//   height: 32px;
+//   pointer-events: none; /* Дозволяє клікати крізь іконку одразу на інпут */
+// }

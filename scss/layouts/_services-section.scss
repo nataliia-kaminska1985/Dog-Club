@@ -1,0 +1,28 @@
+.services-section {
+  margin-bottom: 96px;
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  &__title {
+    margin-bottom: 48px;
+  }
+
+  &__list {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+  }
+}
+
+.move-services {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+.move-services span {
+  color: var(--color-brand-normal);
+}

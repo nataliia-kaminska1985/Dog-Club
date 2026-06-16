@@ -1,0 +1,309 @@
+/*utils*/
+@import "./utils/fonts";
+@import "./utils/variables";
+@import "./base";
+@import "./utils/utils";
+
+/* components */
+@import "./layouts/contact-section";
+@import "./components/buttons";
+// @import "./components/carousel-button";
+@import "./components/checkbox";
+// @import "./components/customer-card";
+@import "./components/c-order-form";
+@import "./components/inputs";
+@import "./components/link";
+@import "./components/services-card";
+
+/*layout*/
+// @import "./layouts/customer-section";
+@import "./layouts/_dog-walking-section";
+@import "./layouts/footer";
+@import "./layouts/heder";
+@import "./layouts/hero-section";
+@import "./layouts/modal";
+@import "./layouts/services_bg_wrapper";
+@import "./layouts/services-section";
+
+// .customer-title {
+//   margin-bottom: 48px;
+// }
+// .carousel-wrap {
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   gap: 24px;
+// }
+
+// /* overflow:hidden — ховає зайві картки */
+// .track-outer {
+//   overflow: hidden;
+//   flex: 1;
+//   margin: 0 12px;
+// }
+
+// .track {
+//   width: 100%;
+//   display: flex;
+//   gap: 24px;
+//   list-style: none;
+//   padding: 0;
+//   margin: 0;
+//   transition: transform 0.42s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+// }
+
+// /* рівно 3 картки у viewport */
+// .card {
+//   transition:
+//     transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+//     box-shadow 0.4s ease,
+//     opacity 0.4s ease;
+//   will-change: transform, box-shadow;
+
+//   position: relative;
+//   flex: 0 0 calc(33.333% - 16px);
+//   min-width: 0;
+//   border-radius: 24px; /* Робимо кути одразу більш округлими */
+//   overflow: hidden; /* Гарантує, що зображення не вилізе за межі кутів */
+// }
+
+// /* Стан вибраної (активної) картки — ефект помітно на передньому плані */
+// .card.selected {
+//   transform: translateY(-12px) scale(1.06); /* Сильніше піднімається та збільшується */
+//   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25); /* Глибока, виражена тінь */
+//   z-index: 10; /* Виводить чітко поверх інших */
+// }
+
+// /* Неактивні картки стають більш прозорими, щоб сфокусувати увагу на вибраній */
+// .card:not(.selected) {
+//   opacity: 0.55; /* Робимо фон значно блідішим */
+//   transform: translateY(0) scale(1);
+// }
+
+// /* Якщо потрібно зробити неактивні картки трохи менш помітними (опціонально) */
+// .card:not(.selected) {
+//   opacity: 0.85;
+// }
+// .card-title {
+//   font-weight: 600;
+//   font-size: 24px;
+//   margin-bottom: 8px;
+// }
+
+// .card-content p {
+//   font-size: 16px;
+//   margin-bottom: 24px;
+// }
+
+// .card-image {
+//   border-radius: 24px;
+// }
+// .card-caption {
+//   text-align: center;
+//   position: absolute;
+//   bottom: 0;
+//   right: 0;
+//   width: 344px;
+//   color: var(--color-primary-light);
+//   background-color: var(--color-secondari-grin);
+//   border-bottom-left-radius: 24px;
+//   border-bottom-right-radius: 24px;
+//   padding: 16px 0;
+// }
+// .card img {
+//   width: 100%;
+//   object-fit: cover;
+//   display: block;
+// }
+
+// /* Кнопки-стрілки */
+// .arrow-btn {
+//   width: 44px;
+//   height: 44px;
+//   border-radius: 50%;
+//   background: #5b9bd5;
+//   border: none;
+//   color: #fff;
+//   cursor: pointer;
+//   font-size: 20px;
+// }
+// .arrow-btn:disabled {
+//   opacity: 0.4;
+// }
+
+// /* Точки */
+// .dots {
+//   display: flex;
+//   justify-content: center;
+//   gap: 10px;
+//   margin-top: 1.25rem;
+// }
+// .dot {
+//   width: 10px;
+//   height: 10px;
+//   border-radius: 50%;
+//   background: #ccc;
+//   border: none;
+//   cursor: pointer;
+// }
+// .dot.active {
+//   background: #e8a020;
+//   transform: scale(1.3);
+// }
+// .customer-section__container {
+//   overflow: hidden; // це головне! без цього картки не ховаються
+//   flex: 1;
+// }
+.customer-section {
+  padding: 40px 0;
+}
+
+.section-centered {
+  text-align: center;
+}
+
+.carousel-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.track-outer {
+  overflow: hidden; /* Ховає все, що виходить за межі екрану */
+  flex: 1;
+  margin: 0 12px;
+  padding: 40px 0; /* Запас для тіні та підняття вибраної картки */
+}
+
+.track {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  /* Плавний переїзд при зсуві */
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+}
+
+.card {
+  /* Плавні ефекти трансформації, тіні та прозорості */
+  transition:
+    transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    box-shadow 0.4s ease,
+    opacity 0.4s ease;
+  will-change: transform, box-shadow;
+
+  position: relative;
+  /* Розрахунок ширини, щоб на екрані поміщалося 3 картки */
+  flex: 0 0 calc(33.333% - 16px);
+  min-width: 0;
+  border-radius: 24px;
+  overflow: hidden; /* Гарантує, що вміст не вилізе за округлені кути */
+  background: #fff;
+}
+
+/* Вибрана (активна, центральна) картка */
+.card.selected {
+  transform: translateY(-16px) scale(1.04); /* Піднімається та збільшується */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25); /* Глибока, м'яка тінь */
+  z-index: 10; /* Виводить чітко на передній план */
+  opacity: 1;
+}
+
+/* Неактивні картки стають трохи блідішими */
+.card:not(.selected) {
+  opacity: 0.5;
+  transform: translateY(0) scale(1);
+}
+
+.card-image {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+.card-caption {
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  color: var(--color-primary-light, #fff);
+  background-color: var(--color-secondari-grin, rgba(0, 0, 0, 0.7));
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  padding: 16px 0;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.card-caption p {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.card-bones {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Кнопки-стрілки */
+.arrow-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #5b9bd5;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition:
+    background-color 0.3s,
+    opacity 0.3s;
+}
+
+.arrow-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Точки навігації */
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 1.25rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ccc;
+  border: none;
+  cursor: pointer;
+  transition:
+    transform 0.3s,
+    background-color 0.3s;
+}
+
+.dot.active {
+  background: #e8a020;
+  transform: scale(1.3);
+}
